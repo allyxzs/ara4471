@@ -1,0 +1,7 @@
+name: ara4471
+version: 1.0.0
+description: ARA 4471 Organizer Book Fairs & Used Bookstores reading agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
